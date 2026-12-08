@@ -226,15 +226,20 @@
         }
 
         .status-item {
-            display: grid;
-            grid-template-columns: minmax(150px, 220px) 1fr 55px;
-            align-items: center;
-            gap: 14px;
-        }
+    display: grid;
+    grid-template-columns: minmax(150px, 220px) 1fr 55px;
+    align-items: center;
+    gap: 14px;
+    max-width: 750px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    }
 
         .status-label {
-            font-weight: 700;
-        }
+    font-weight: 700;
+    text-align: center;
+    }  
 
         .status-track {
             height: 12px;
@@ -254,7 +259,7 @@
         }
 
         .status-percent {
-            text-align: right;
+            text-align: center;
             font-weight: 700;
         }
 
